@@ -1,7 +1,11 @@
 node版本：v20.18.+长期支持版
+
 c++构建工具：需支持c++20
+
 python：高于3.10
+
 依赖安装： npm ci
+
 bulid: vsc 中按 ctrl + shift + b
 
 win系统上本机安装依赖不可使用nvm，默认的空格会导致gyp构建失败
