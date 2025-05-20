@@ -16,8 +16,9 @@ win10 前端
 使用XRDP协议的远程桌面调试gui
 
 win系统上本机安装依赖不可使用nvm，默认的空格会导致gyp构建失败
-fnm和powershell有bug
 
-先使用对应系统包管理器安装官方bulid文档给出的给出的依赖
+win11上fnm配合powershell有bug
+
+先使用对应系统包管理器安装官方bulid文档给出的依赖
 
 linux的x11环境会缺奇奇怪怪的库
