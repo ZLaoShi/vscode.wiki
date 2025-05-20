@@ -8,6 +8,13 @@ python：高于3.10
 
 bulid: vsc 中按 ctrl + shift + b
 
+调试： bulid完成后按F5
+
+个人环境：
+opensuse leap15.6 后端
+win10 前端
+使用XRDP协议的远程桌面调试gui
+
 win系统上本机安装依赖不可使用nvm，默认的空格会导致gyp构建失败
 fnm和powershell有bug
 
